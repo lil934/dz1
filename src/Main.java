@@ -1,4 +1,5 @@
 import java.util.Random;
+import java.util.Scanner;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -187,7 +188,7 @@ public class Main {
 
  //       11.77. Найти число пар соседних элементов массива, оканчивающихся нулем.
 
-        int[] arr = {12, 23, 20, 30, 40, 60, 14, 100, 90};
+  /*      int[] arr = {12, 23, 20, 30, 40, 60, 14, 100, 90};
         int result = 0;
         for (int i = 1; i < arr.length; i++) {
             if (arr[i] % 10 == 0 && arr[i - 1] % 10 == 0) {
@@ -196,8 +197,34 @@ public class Main {
         }
         System.out.println();
         System.out.println("Число пар  соседних элементов оканчивающихся нулем = " + result);
+*/
 
+        //Известны данные о количестве осадков, выпавших за каждый день марта.
+        //Верно ли, что осадков не было 10 дней в месяц?
+  /*      int[] arr = new int[30];
+        Random ran = new Random();
+        int noOsadki = 0;
 
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = ran.nextInt(-10, 30);
+            System.out.print(arr[i] + " ");
+            if (arr[i] <= 0) {
+                noOsadki++;
+            }
+        }
+        System.out.println();
+        System.out.println("Дней без осадков = " + noOsadki);
+        System.out.println(noOsadki == 10 ? "Yes" : "No");
+        */
+        //Найти среднее арифметическое элементов массива, больших числа 10.
+        Scanner sc = new Scanner(System.in);
+        int n= sc.nextInt();
+        int[]arr = new int [n];
+        Random random = new Random();
+        int result =0;
+        for (int i=0; i< arr.length; i++) {
+            arr[i]= random.nextInt();
+        }
     }
 
 }
